@@ -14,6 +14,8 @@ export const nav = {
     { label: "My Book", href: "/book" },
     { label: "Media", href: "/media" },
   ],
+  // LinkedIn logo shown at the far right of the navigation bar.
+  linkedin: "https://www.linkedin.com/in/mikelmangold",
 };
 
 // Placeholder shown at /media until the page is built.
@@ -31,7 +33,7 @@ export const hero = {
     "I'm an entrepreneur working at the edge of deep tech - photonics, semiconductors, 2D materials, and advanced materials - turning hard science into commercial traction.",
   // Second line of the intro. The link text is shown in gold.
   dayNight: {
-    before: "Venture builder at Fraunhofer HHI by day. By night, I run an outbound, HubSpot, and marketing agency at ",
+    before: "Venture builder at Fraunhofer HHI by day. By night, I run a GTM engineering agency at ",
     linkLabel: "goldup-e.ai",
     linkHref: "https://goldup-e.ai",
     after: ".",
@@ -438,14 +440,17 @@ export const meta = {
 };
 
 // "Special Event" banner shown on the home page right under the hero.
-// To hide it after the event, set `show` to false.
+// The webinar is over: the banner now invites people to get the recording.
+// To hide it, set `show` to false.
 export const specialEvent = {
   show: true,
-  badge: "Special Event · Coming up soon",
+  badge: "Webinar Recording · Now available",
   title: "Is Your Outbound Approach Ready for 2027?",
-  date: "Tuesday, December 8, 2026 · 20:00 Berlin time",
+  date: "Recorded live on Tuesday, December 8, 2026",
   description:
-    "Most outbound fails in one of three places: a list full of bounces and wrong-fit accounts, copy that is obviously templated, or no system behind it. Join me live and get your outbound ready for 2027.",
-  lumaEventId: "evt-wujvNZfK9DFVuFA",
-  ctaLabel: "Register for Event",
+    "In this webinar we looked at the three places where most outbound fails: a list full of bounces and wrong-fit accounts, copy that is obviously templated, and no system behind it. Then we walked through how to fix each one before 2027. Missed it? The full recording is available on goldup-e.ai. Fill in the short form and you get access.",
+  ctaHref: "https://42f67y.share-na2.hsforms.com/2mNTY0kFdRAeXOUiM6UZOWQ",
+  ctaLabel: "Get the Recording",
+  siteHref: "https://www.goldup-e.ai",
+  siteLabel: "or visit goldup-e.ai",
 };

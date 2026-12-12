@@ -31,7 +31,7 @@ export default function Home() {
         <Testimonials />
         <Contact />
         <footer className="py-10 border-t border-ink/10 text-sm text-ink/50">
-          Made with Claude Code · Berlin · 2026
+          Berlin · 2026
         </footer>
       </main>
     </>
